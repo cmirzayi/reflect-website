@@ -13,12 +13,12 @@
 
   <!-- ═══════════════════════════════════════════════════════════
        GOOGLE ANALYTICS 4
-       1. Replace G-XXXXXXXXXX below with your Measurement ID.
+       1. Replace G-SRNBQV21V0 below with your Measurement ID.
        2. The script automatically reads the ?pid= URL parameter
           and sends it to GA4 as the user_id so you can track
           which participants visited.
        ══════════════════════════════════════════════════════════ -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SRNBQV21V0"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){ dataLayer.push(arguments); }
@@ -28,7 +28,7 @@
     const params = new URLSearchParams(window.location.search);
     const pid = params.get('pid');
 
-    gtag('config', 'G-XXXXXXXXXX', {
+    gtag('config', 'G-SRNBQV21V0', {
       // Send pid as user_id so GA4 can report per-participant visits
       ...(pid && { user_id: pid })
     });
