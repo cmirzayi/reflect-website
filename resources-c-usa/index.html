@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources — REFLECT Study</title>
+  <meta name="description" content="Helpful resources for REFLECT study participants." />
+
+  <!-- Prevent search engine indexing -->
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <!-- ═══════════════════════════════════════════════════════════
+       GOOGLE ANALYTICS 4
+       1. Replace G-XXXXXXXXXX below with your Measurement ID.
+       2. The script automatically reads the ?pid= URL parameter
+          and sends it to GA4 as the user_id so you can track
+          which participants visited.
+       ══════════════════════════════════════════════════════════ -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    // Read participant ID from URL: ?pid=P001
+    const params = new URLSearchParams(window.location.search);
+    const pid = params.get('pid');
+
+    gtag('config', 'G-XXXXXXXXXX', {
+      // Send pid as user_id so GA4 can report per-participant visits
+      ...(pid && { user_id: pid })
+    });
+
+    // Also fire a named event so it shows up clearly in GA4 reports
+    if (pid) {
+      gtag('event', 'participant_page_view', { participant_id: pid });
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <div class="nav-logo-mark">R</div>
+        <span class="nav-logo-text">REFLECT Study</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='true'?'false':'true'); document.querySelector('.nav-links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../resources.html" class="active">Resources</a></li>
+        <li><a href="../faq.html">FAQ</a></li>
+        <li><a href="../team.html">Our Team</a></li>
+        <li><a href="../contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Resources</h1>
+      <p>Helpful information and support for study participants and the broader community.</p>
+    </div>
+  </section>
+
+  <!-- Main Content — to be filled in by study staff -->
+  <section class="section section--alt">
+    <div class="container">
+
+      <div class="placeholder-note">
+        <strong>Note for study staff:</strong> This page is ready for control-condition resources to be added. Replace the placeholder sections below with the appropriate links, documents, and materials for this study arm.
+      </div>
+
+      <!-- Add resource sections here -->
+      <!-- Example structure:
+      <div class="resource-section">
+        <div class="resource-section-title">Section Title</div>
+        <ul class="resource-list">
+          <li><a href="#">Resource name</a></li>
+        </ul>
+      </div>
+      -->
+
+      <hr class="divider" style="margin: 2.5rem 0;" />
+
+      <div class="callout">
+        <h3>Can't Find What You're Looking For?</h3>
+        <p>Reach out to our study team and we'll point you in the right direction.</p>
+        <a href="../contact.html" class="btn btn-primary">Contact the Study Team</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">REFLECT Study</div>
+        <p class="footer-funding">
+          This study is funded by the National Institutes of Health.<br>
+          Conducted by researchers at the CUNY School of Public Health,<br>
+          University of California San Francisco, and University of Tampa.
+        </p>
+      </div>
+      <nav class="footer-nav">
+        <a href="../index.html">Home</a>
+        <a href="../resources.html">Resources</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../team.html">Our Team</a>
+        <a href="../contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div class="footer-bottom container">
+      &copy; <script>document.write(new Date().getFullYear())</script> REFLECT Study. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

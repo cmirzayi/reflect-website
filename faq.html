@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — REFLECT Study</title>
+  <meta name="description" content="Frequently asked questions about the REFLECT study." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0b0a1f" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* --- FAQ accordion --- */
+    .faq-section { margin-bottom: 3rem; }
+
+    .faq-section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      border-left: 4px solid var(--gold);
+      padding-left: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: box-shadow 0.15s;
+    }
+
+    details[open] {
+      box-shadow: var(--shadow);
+      border-color: #cdb8f5;
+    }
+
+    summary {
+      list-style: none;
+      padding: 1rem 1.1rem;
+      font-weight: 600;
+      font-size: 0.97rem;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      user-select: none;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--blue);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+      line-height: 1;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      padding: 0 1.1rem 1rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      border-top: 1px solid var(--border);
+      padding-top: 0.85rem;
+    }
+
+    .faq-answer p + p { margin-top: 0.65rem; }
+
+    .placeholder-q {
+      font-style: italic;
+      color: #888;
+    }
+
+    .placeholder-a {
+      font-style: italic;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="images/reflect-logo-nav.jpg" alt="" class="nav-logo-mark" width="44" height="44" />
+        <span class="nav-logo-text">REFLECT Study</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='true'?'false':'true'); document.querySelector('.nav-links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Frequently Asked Questions</h1>
+      <p>Answers to common questions about the REFLECT study. Don't see what you're looking for? <a href="contact.html">Contact us.</a></p>
+    </div>
+  </section>
+
+  <!-- FAQ Content -->
+  <section class="section section--alt">
+    <div class="container">
+
+      <!-- ── About the Study ── -->
+      <div class="faq-section">
+        <div class="faq-section-title">About the Study</div>
+        <div class="faq-list">
+
+          <details>
+            <summary>What is the REFLECT study?</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder — study staff to fill in a participant-friendly description of the study's purpose and approach.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "Who is funding this research?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "How long has this research been going on?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+      <!-- ── Participation & Procedures ── -->
+      <div class="faq-section">
+        <div class="faq-section-title">Participation &amp; Procedures</div>
+        <div class="faq-list">
+
+          <details>
+            <summary>How long is the study?</summary>
+            <div class="faq-answer">
+              <p>The REFLECT study lasts 12 months. You will be asked to complete surveys and provide samples at baseline and at 3, 6, 9, and 12 months.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Do I need to come into a clinic or lab?</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder — e.g., confirm that all participation is remote and samples are mailed in.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What happens if I miss a survey or sample deadline?</summary>
+            <div class="faq-answer">
+              <p>Please reach out to the study team as soon as you can — we understand that things come up. We will do our best to work with you to complete any missed steps.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Can I withdraw from the study?</summary>
+            <div class="faq-answer">
+              <p>Yes. Participation is completely voluntary. You may withdraw at any time, for any reason, without penalty or loss of any benefits you are otherwise entitled to.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "What happens after the 12-month study period ends?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+      <!-- ── Samples & Testing ── -->
+      <div class="faq-section">
+        <div class="faq-section-title">Samples &amp; Testing</div>
+        <div class="faq-list">
+
+          <details>
+            <summary>How do I collect my hair sample?</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder — brief instructions or link to instructional video. E.g., "Your kit includes step-by-step instructions and we have a short video guide available here: [link]."]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What is the urine test and how does it work?</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder — participant-friendly explanation of the at-home urine tenofovir test: what it measures, how quick it is, how to upload results.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How do I mail my samples back?</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder — explain that pre-paid, pre-addressed return envelopes are included in every kit.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>What if my sample kit doesn't arrive?</summary>
+            <div class="faq-answer">
+              <p>Contact the study team right away and we will send a replacement kit. Making sure your mailing address is up to date with us is the best way to avoid delays.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "Will I find out my HIV test result?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+      <!-- ── Telehealth Counseling ── -->
+      <div class="faq-section">
+        <div class="faq-section-title">Telehealth Counseling Sessions</div>
+        <div class="faq-list">
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "What happens during a counseling session?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "What platform will my counseling session be on?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer — e.g., HIPAA-compliant Zoom.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "What if I need to reschedule my session?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+      <!-- ── Privacy & Confidentiality ── -->
+      <div class="faq-section">
+        <div class="faq-section-title">Privacy &amp; Confidentiality</div>
+        <div class="faq-list">
+
+          <details>
+            <summary>How is my personal information protected?</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder — explain that samples are linked only by a study ID code, data is stored securely, and who has access to study data.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "Will my PrEP provider or doctor be told about my participation?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "Is my data shared with anyone outside the research team?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer.]</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+      <!-- ── Compensation ── -->
+      <div class="faq-section">
+        <div class="faq-section-title">Compensation</div>
+        <div class="faq-list">
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "Will I be compensated for participating?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder — describe compensation structure per task: e.g., $50 per hair sample, $40 per survey, etc.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "How and when will I receive payment?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer — e.g., Amazon gift card or Cash App, timeline.]</p>
+            </div>
+          </details>
+
+          <details>
+            <summary class="placeholder-q">[Placeholder question — e.g., "What if I only complete part of a visit?"]</summary>
+            <div class="faq-answer">
+              <p class="placeholder-a">[Placeholder answer — clarify that compensation is provided per task.]</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+      <hr class="divider" style="margin: 0.5rem 0 2.5rem;" />
+
+      <div class="callout">
+        <h3>Still Have Questions?</h3>
+        <p>Our study team is happy to help — reach out anytime.</p>
+        <a href="contact.html" class="btn btn-primary">Contact Us</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">REFLECT Study</div>
+        <p class="footer-funding">
+          This study is funded by the National Institutes of Health.<br>
+          Conducted by researchers at the CUNY School of Public Health,<br>
+          University of California San Francisco, and University of Tampa.
+        </p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="faq.html">FAQ</a>
+        <a href="team.html">Our Team</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div class="footer-bottom container">
+      &copy; <script>document.write(new Date().getFullYear())</script> REFLECT Study. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

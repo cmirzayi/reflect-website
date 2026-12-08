@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REFLECT Study</title>
+  <meta name="description" content="REFLECT is a research study focused on supporting PrEP adherence and HIV prevention." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0b0a1f" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="images/reflect-logo-nav.jpg" alt="" class="nav-logo-mark" width="44" height="44" />
+        <span class="nav-logo-text">REFLECT Study</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='true'?'false':'true'); document.querySelector('.nav-links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <img src="images/reflect-logo-600.jpg"
+           srcset="images/reflect-logo-600.jpg 600w, images/reflect-logo.jpg 1200w"
+           sizes="(max-width: 860px) 320px, 440px"
+           alt="The REFLECT Study logo: a glowing disco ball with the words 'the REFLECT study'"
+           class="hero-logo" width="440" height="440" />
+      <div>
+      <div class="hero-eyebrow">Research Study</div>
+      <h1>Welcome to the<br><span>REFLECT Study</span></h1>
+      <p class="hero-subtitle">
+        A research study supporting PrEP adherence and HIV prevention for gay and bisexual men, conducted by researchers at CUNY, UCSF, and the University of Tampa.
+      </p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">Contact the Study Team</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About the Study -->
+  <section class="section section--alt" id="about">
+    <div class="container">
+      <div class="section-label">About REFLECT</div>
+      <h2 class="section-title">What Is the REFLECT Study?</h2>
+      <p class="section-intro">
+        REFLECT is a research study designed to help people who take PrEP (pre-exposure prophylaxis) stay on track with their medication. The study explores whether combining at-home PrEP adherence testing with supportive telehealth counseling can improve long-term adherence and HIV prevention.
+      </p>
+
+      <div class="card-grid card-grid--3">
+        <div class="card">
+          <div class="card-icon">💊</div>
+          <div class="card-title">Supporting PrEP Adherence</div>
+          <p class="card-text">
+            PrEP is highly effective at preventing HIV when taken consistently. REFLECT is designed to help participants stay on track, even during challenging periods.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏠</div>
+          <div class="card-title">At-Home Self-Testing</div>
+          <p class="card-text">
+            Participants in the study may use a simple, rapid at-home urine test to check their recent PrEP adherence — no lab visit required, with results in minutes.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💬</div>
+          <div class="card-title">Telehealth Counseling</div>
+          <p class="card-text">
+            Some participants receive telehealth counseling sessions via secure video, offering personalized support to help with PrEP adherence in a non-judgmental, confidential setting.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What to Expect -->
+  <section class="section" id="participation">
+    <div class="container">
+      <div class="section-label">Participation</div>
+      <h2 class="section-title">What to Expect</h2>
+      <p class="section-intro">
+        The REFLECT study runs for 12 months. Here is a general overview of what participation involves.
+      </p>
+
+      <div style="max-width: 620px;">
+        <div class="steps">
+
+          <div class="step">
+            <div style="position:relative; display:flex; flex-direction:column; align-items:center;">
+              <div class="step-number">1</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <div class="step-title">Enrollment &amp; Baseline</div>
+              <p class="step-text">You will complete a baseline survey and provide self-collected hair and oral fluid samples, which are mailed to our laboratory. These samples help us measure your starting point.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div style="position:relative; display:flex; flex-direction:column; align-items:center;">
+              <div class="step-number">2</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <div class="step-title">Randomization</div>
+              <p class="step-text">You will be randomly assigned to one of two groups. One group receives the REFLECT intervention (at-home testing + telehealth counseling); the other receives standard care through your existing PrEP provider.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div style="position:relative; display:flex; flex-direction:column; align-items:center;">
+              <div class="step-number">3</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <div class="step-title">Follow-Up Visits (3, 6, 9 &amp; 12 Months)</div>
+              <p class="step-text">At each follow-up, you will complete a brief online survey and mail in hair samples. Oral fluid samples for HIV testing are collected at 6 and 12 months. Everything is done remotely — there are no required clinic visits.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div style="position:relative; display:flex; flex-direction:column; align-items:center;">
+              <div class="step-number">4</div>
+            </div>
+            <div class="step-body">
+              <div class="step-title">Study Completion</div>
+              <p class="step-text">After 12 months, your participation is complete. Some participants may be invited for an optional exit interview to share their experiences and help improve future research.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why It Matters -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-label">Why It Matters</div>
+      <h2 class="section-title">Helping End the HIV Epidemic</h2>
+      <p class="section-intro">
+        PrEP can reduce the risk of getting HIV by up to 99% when taken as prescribed. REFLECT aims to make that protection more accessible and sustainable for the people who need it most.
+      </p>
+
+      <div class="card-grid card-grid--2">
+        <div class="card">
+          <div class="card-icon">🔬</div>
+          <div class="card-title">Evidence-Based Approach</div>
+          <p class="card-text">
+            REFLECT builds on prior pilot research demonstrating that at-home urine testing combined with supportive counseling can meaningfully improve PrEP adherence over time.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📡</div>
+          <div class="card-title">Fully Remote &amp; Accessible</div>
+          <p class="card-text">
+            Every part of the study — surveys, biospecimen collection, counseling sessions — is designed to be completed from home, making it accessible no matter where you live.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔒</div>
+          <div class="card-title">Confidential &amp; Secure</div>
+          <p class="card-text">
+            All study data is protected. Counseling sessions use HIPAA-compliant video platforms. Biospecimens are linked only by a study ID code, not your name.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <div class="card-title">Non-Judgmental Support</div>
+          <p class="card-text">
+            Our trained counselors are here to support you, not judge you. Counseling sessions are designed to be collaborative, strengths-based, and centered on your goals.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="callout">
+        <h3>Have Questions?</h3>
+        <p>Our study team is happy to answer any questions you have about the REFLECT study.</p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">REFLECT Study</div>
+        <p class="footer-funding">
+          This study is funded by the National Institutes of Health.<br>
+          Conducted by researchers at the CUNY School of Public Health,<br>
+          University of California San Francisco, and University of Tampa.
+        </p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="faq.html">FAQ</a>
+        <a href="team.html">Our Team</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div class="footer-bottom container">
+      &copy; <script>document.write(new Date().getFullYear())</script> REFLECT Study. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
